@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Play Minecraft</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: black;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    #playButton {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 20px 40px;
+      font-size: 24px;
+      cursor: pointer;
+      background: #1e90ff;
+      color: white;
+      border: none;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <button id="playButton">Click to Play Fullscreen</button>
+  <iframe id="gameFrame" src="" style="display:none;" allow="fullscreen; pointer-lock"></iframe>
+
+  <script>
+    const button = document.getElementById('playButton');
+    const iframe = document.getElementById('gameFrame');
+
+    button.addEventListener('click', () => {
+      iframe.src = 'https://theunblock3dlabs.github.io/sourced/play/minecraft/';
+      iframe.style.display = 'block';
+      button.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
